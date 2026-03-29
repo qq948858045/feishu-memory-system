@@ -11,6 +11,7 @@ Use this skill to keep the Feishu memory stack healthy end to end.
 
 - `references/memory-architecture.md`
 - `references/common-scenarios.md`
+- `references/module-map.md`
 - `references/maintainer-playbook.md`
 - `references/validation.md`
 
