@@ -30,6 +30,14 @@ Use this skill to keep the Feishu memory stack healthy end to end.
 - `/home/river/.openclaw/extensions/openclaw-lark`
   - inbound dispatch, memory lookup injection, runtime toggle
 
+## CLI quick use
+
+From `feishu-memory-ingress/`:
+
+- `npm run query -- "<question>"` to inspect relevant memory hits
+- `npm run prompt -- "<question>"` to print a memory-aware assistant prompt
+- `npm run check` to run syntax checks on the JS modules
+
 ## Validate before publishing
 
 - Run syntax checks on touched JS files.
